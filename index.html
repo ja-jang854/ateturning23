@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>hbd?hbd!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="background-animation">
+
+    <!-- emojis -->
+    <span>˚˖𓍢ִ໋❀</span>
+    <span>₊̚ʚ ᗢ₊̊✧ ﾟ.</span>
+    <span>♡ྀི</span>
+    <span>⋆˙✧</span>
+    <span>ʚଓ</span>
+    <span>☘</span>
+    <span>𓏲ּ𝄢</span>
+    <span>𓏲 ๋࣭ ࣪ ˖</span>
+    <span>⚝</span>
+    <span>✧˖°</span>
+
+    <!-- ⭐ MULTIPLE FLOATING FACES -->
+    <img src="herface.jpg" class="face f1">
+    <img src="herface.jpg" class="face f2">
+    <img src="herface.jpg" class="face f3">
+    <img src="herface.jpg" class="face f4">
+    <img src="herface.jpg" class="face f5">
+
+  </div>
+
+  <!-- Slide 1 -->
+  <div class="slide active">
+    <div class="card">
+      <h1>HAPPY BIRTHDAY TO THE STRONGEST PERSON IN THE WORLD</h1>
+      <p>MY ATE BEBE</p>
+    </div>
+  </div>
+
+  <!-- Slide 2 -->
+  <div class="slide">
+    <div class="photo-card">
+      <div class="photo-gallery">
+        <img src="pic1.jpg">
+        <img src="pic2.jpg">
+        <img src="pic3.jpg">
+        <img src="pic4.jpg">
+        <img src="pic5.jpg">
+        <img src="pic6.jpg">
+      </div>
+    </div>
+  </div>
+
+  <!-- Slide 3 -->
+  <div class="slide">
+    <div class="card long-text">
+      <div class="message">
+        <p>
+To the strongest woman that i know, happy 23rd birthday!
+i know life hasn't been going the way we wanted, especially for u. You've suffered a lot, and i truly believe u didn't deserve any of the hardships u've experienced. You are a good person, Ate.
+
+u are the best older sister to me, the best younger sister to Kuya, the best daughter to Papa and Mama, the best friend to your friends, the best Ate to our cousins, and the best niece to our titas and titos.
+
+u are an amazing person, and you deserve all the kindness and genuine happiness that life can offer.
+
+i will always look forward to the day when all your hard work pays off, and you finally find peace of mind.
+
+I love you, Ate. i appreciate u.
+happy birthday, and i miss you! see u soon!
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- buttons -->
+  <button class="prev" onclick="changeSlide(-1)">❮</button>
+  <button class="next" onclick="changeSlide(1)">❯</button>
+
+</div>
+
+<script>
+  let currentSlide = 0;
+  const slides = document.querySelectorAll(".slide");
+
+  function showSlide(index) {
+    slides.forEach(s => s.classList.remove("active"));
+    slides[index].classList.add("active");
+  }
+
+  function changeSlide(direction) {
+    currentSlide += direction;
+
+    if (currentSlide >= slides.length) currentSlide = 0;
+    if (currentSlide < 0) currentSlide = slides.length - 1;
+
+    showSlide(currentSlide);
+  }
+</script>
+
+</body>
+</html>
